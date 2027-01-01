@@ -24,19 +24,22 @@ I’m a B.Tech graduate in Artificial Intelligence and Machine Learning with han
 
 ---
 
-## 💼 Experience
-
-### Data Analytics Intern | TheSmartBridge
-*June 2025 – August 2025*
-
-- Analyzed and transformed 50K+ records using Power BI, DAX, and Power Query.
-- Built 4+ interactive dashboards to track KPIs and production trends.
-- Used time-series analysis to examine 60+ years of data and identify long-term patterns.
-- Improved and validated data models and calculated measures for dashboard performance.
-
----
-
 ## 🚀 Featured Projects
+
+### 🏠 Global Airbnb Performance Dashboard
+**Power BI · Power Query · DAX**
+
+An interactive Power BI dashboard exploring Airbnb listings, pricing, ratings, and review activity across 10 cities.
+
+- Analyzed **279,712 listings**, **182,024 hosts**, **144 property types**, and **5.37 million reviews**.
+- Compared listing activity, market share, prices, ratings, review patterns, and host trust indicators across cities and room types.
+- Built overview, market share and ratings, detailed ratings, and reviews/seasonality/trust dashboard pages.
+- Key dashboard findings include Paris, New York, and Sydney accounting for about 48% of listings, and 98.8% of reviewers leaving three or fewer reviews.
+
+![Dashboard overview](Images/Dashboard_Overview.PNG)
+
+[View project on GitHub](https://github.com/sarthakpant-data/Airbnb-Analytics)
+
 
 ### 💳 Loan Trends & Portfolio Performance Analytics
 **MySQL · SQL · Excel**
@@ -58,20 +61,16 @@ Created an end-to-end dashboard exploring more than 60 years of global food prod
 
 [View project on GitHub](https://github.com/sarthakpant-data/Global-Food-Production-Analysis)
 
-### 🏠 Global Airbnb Performance Dashboard
-**Power BI · Power Query · DAX**
 
-An interactive Power BI dashboard exploring Airbnb listings, pricing, ratings, and review activity across 10 cities.
+### 🏠 Airbnb Analytics: Pricing Trends & Market Insights
+**Python · Pandas · scikit-learn · Matplotlib · Seaborn**
 
-- Analyzed **279,712 listings**, **182,024 hosts**, **144 property types**, and **5.37 million reviews**.
-- Compared listing activity, market share, prices, ratings, review patterns, and host trust indicators across cities and room types.
-- Built overview, market share and ratings, detailed ratings, and reviews/seasonality/trust dashboard pages.
-- Key dashboard findings include Paris, New York, and Sydney accounting for about 48% of listings, and 98.8% of reviewers leaving three or fewer reviews.
+Explored 40K+ Airbnb listings to understand pricing, location differences, and demand patterns.
 
-![Dashboard overview](Images/Dashboard_Overview.PNG)
+- Analyzed 10+ features, including price, location, room type, and availability.
+- Created 10+ visualizations to communicate findings.
 
 [View project on GitHub](https://github.com/sarthakpant-data/Airbnb-Analytics)
-
 ---
 
 ## 🎓 Education
@@ -82,19 +81,14 @@ Graduated May 2026
 
 ---
 
-## 📜 Certifications
-
-- [Data Analysis with Python — IBM](https://courses.skillsbuild.skillsnetwork.site/certificates/3a47a4c6fe6a48c39cd1d44bf1810667)
-- [SQL Advanced — HackerRank](https://www.hackerrank.com/certificates/dcf59feb224c)
-
----
-
 ## 🌐 Connect with me
 
-- [GitHub](https://github.com/sarthakpant-data)
 - [LinkedIn](https://linkedin.com/in/sarthak-pant)
 - [Email](mailto:sarthakpant113@gmail.com)
 
 **Data → Analysis → Insights.**
+
+
+
 
 
