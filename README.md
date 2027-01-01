@@ -8,14 +8,19 @@ I’m a B.Tech graduate in Artificial Intelligence and Machine Learning with han
 
 ---
 
-## 🛠️ Skills & Tools
+## 🛠️ Tech Stack
 
-- **Data analysis:** SQL, Python, Pandas, NumPy, Excel, Google Sheets
-- **BI and visualization:** Power BI, DAX, Power Query, Matplotlib, Seaborn
-- **Databases:** MySQL
-- **Machine learning:** scikit-learn
-- **Tools:** Git, GitHub, Jupyter Notebook, Google Colab, VS Code
-- **Excel:** PivotTables, VLOOKUP, XLOOKUP
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -67,9 +72,9 @@ Explored 40K+ Airbnb listings to understand pricing, location differences, and d
 
 ## 🎓 Education
 
-**B.Tech, Artificial Intelligence and Machine Learning**  
+**B.Tech in Artificial Intelligence and Machine Learning**  
 Ajay Kumar Garg Engineering College, Ghaziabad  
-November 2022 – May 2026
+Graduated May 2026
 
 ---
 
@@ -87,3 +92,4 @@ November 2022 – May 2026
 - [Email](mailto:sarthakpant113@gmail.com)
 
 **Data → Analysis → Insights.**
+
