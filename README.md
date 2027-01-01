@@ -2,7 +2,7 @@
 
 ### Aspiring Data Analyst | SQL | Python | Excel | Power BI
 
-I’m a B.Tech student in Artificial Intelligence and Machine Learning with hands-on experience analyzing, cleaning, and visualizing data. I’ve worked with **50K+ records**, built interactive KPI dashboards, and used SQL, Excel, Python, and Power BI to turn data into practical insights.
+I’m a B.Tech graduate in Artificial Intelligence and Machine Learning with hands-on experience analyzing, cleaning, and visualizing data. I’ve worked with **50K+ records**, built interactive KPI dashboards, and used SQL, Excel, Python, and Power BI to turn data into practical insights.
 
 🎯 Interested in **Data Analyst, Business Intelligence, and Analytics opportunities**.
 
