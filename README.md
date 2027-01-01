@@ -69,7 +69,7 @@ Explored 40K+ Airbnb listings to understand pricing, location differences, and d
 
 - Analyzed 10+ features, including price, location, room type, and availability.
 - Created 10+ visualizations to communicate findings.
-
+- 
 [View project on GitHub](https://github.com/sarthakpant-data/Airbnb-Analytics)
 ---
 
