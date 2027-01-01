@@ -36,9 +36,9 @@ An interactive Power BI dashboard exploring Airbnb listings, pricing, ratings, a
 - Built overview, market share and ratings, detailed ratings, and reviews/seasonality/trust dashboard pages.
 - Key dashboard findings include Paris, New York, and Sydney accounting for about 48% of listings, and 98.8% of reviewers leaving three or fewer reviews.
 
-![Dashboard overview](https://github.com/sarthakpant-data/Airbnb-Analytics/Images/Dashboard_Overview.PNG)
+![Dashboard overview](https://github.com/sarthakpant-data/Airbnb-Global-Performance/Images/Dashboard_Overview.PNG)
 
-[View project on GitHub](https://github.com/sarthakpant-data/Airbnb-Analytics)
+[View project on GitHub](https://github.com/sarthakpant-data/Airbnb-Global-Performance)
 
 
 ### 💳 Loan Trends & Portfolio Performance Analytics
