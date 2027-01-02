@@ -74,14 +74,6 @@ Explored 40K+ Airbnb listings to understand pricing, location differences, and d
 
 ---
 
-## 🎓 Education
-
-**B.Tech in Artificial Intelligence and Machine Learning**  
-Ajay Kumar Garg Engineering College, Ghaziabad  
-Graduated May 2026
-
----
-
 ## 🌐 Connect with me
 
 - [LinkedIn](https://linkedin.com/in/sarthak-pant)
